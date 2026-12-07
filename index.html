@@ -39,13 +39,13 @@ button{font:500 16px Nunito,system-ui,sans-serif;color:inherit;cursor:pointer}
 </head>
 <body>
 <style>
-.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
-header{display:flex;align-items:center;gap:10px;padding-top:max(18px,env(safe-area-inset-top))}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(5vw,22px)}
+header{display:flex;align-items:center;gap:14px;padding-top:max(30px,calc(env(safe-area-inset-top) + 14px))}
 header h1{font-size:clamp(27px,6vw,42px);line-height:1.05;margin:0;font-weight:800}
 .lang{margin-left:auto;display:flex;border:1.5px solid var(--line);border-radius:999px;padding:2px;flex:none;background:var(--card)}
 .lang button{min-width:44px;min-height:40px;border:0;border-radius:999px;background:none;font-weight:700;font-size:14px;color:var(--soft)}
 .lang button[aria-pressed=true]{background:var(--accent);color:#fff}
-.sub{margin:6px 0 0;color:var(--soft);font-size:15px;min-height:1.55em}
+.sub{margin:12px 0 0;max-width:46ch;color:var(--soft);font-size:15px;min-height:1.55em}
 header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:32px;line-height:1;box-shadow:0 6px 16px rgb(216 52 79/.35);flex:none}
 </style>
 <div class="wrap">
@@ -53,10 +53,10 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 <p id="sub" class="sub"></p>
 
 <style>
-.stage{position:relative;height:clamp(300px,78vw,440px);margin-top:4px}
+.stage{position:relative;height:clamp(300px,78vw,440px);margin-top:6px}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
 .stage canvas:active{cursor:grabbing}
-.pick{display:flex;justify-content:center;margin:-2px 0 6px}
+.pick{display:flex;justify-content:center;margin:18px 0 10px}
 .pick .btn{font-weight:700;font-size:15px}
 </style>
 <div class="stage"><canvas id="cake" role="img"></canvas></div>
@@ -64,7 +64,7 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 
 <style>
 .sec h2{font-size:22px;margin:8px 0 8px;font-weight:800}
-.up{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.up{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .up button{width:100%;display:flex;align-items:center;gap:14px;min-height:62px;padding:8px 14px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);text-align:left}
 .up .tx{display:flex;flex-direction:column;line-height:1.3}
 .up .nm{font-weight:600;font-size:17px}
@@ -78,10 +78,10 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 </style>
 
 <style>
-.tools{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0 max(30px,env(safe-area-inset-bottom))}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;padding:28px 0 max(44px,calc(env(safe-area-inset-bottom) + 24px));border-top:1.5px solid var(--line)}
 .tools .btn{font-size:15px}
 .tools label.btn{display:inline-flex;align-items:center;cursor:pointer}
-.foot{width:100%;font-size:14px;color:var(--soft);margin:6px 0 0}
+.foot{width:100%;font-size:14px;line-height:1.6;color:var(--soft);margin:10px 0 0;max-width:60ch}
 </style>
 <div class="tools">
 <button class="btn" id="icsAll" data-i="icsAll"></button>
@@ -95,11 +95,11 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 .ov{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center;background:rgb(40 15 20/.45);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .sheet{width:min(720px,100%);max-height:92vh;overflow:auto;background:var(--card);border-radius:24px 24px 0 0;padding-bottom:max(20px,env(safe-area-inset-bottom));animation:rise .32s cubic-bezier(.2,.8,.2,1)}
 @keyframes rise{from{transform:translateY(40px);opacity:0}}
-.sh{display:flex;align-items:center;gap:6px;padding:14px 14px 12px 18px;background:var(--mc,var(--card));color:var(--hc,var(--ink));position:sticky;top:0;z-index:1}
+.sh{display:flex;align-items:center;gap:8px;padding:18px 16px 16px 22px;background:var(--mc,var(--card));color:var(--hc,var(--ink));position:sticky;top:0;z-index:1}
 .sh h2{margin:0 auto 0 0;font-size:24px;font-weight:800;line-height:1.1}
 .sh h2 small{font-size:16px;font-weight:400;opacity:.7}
 .ib{width:44px;height:44px;border-radius:50%;border:0;background:rgb(255 255 255/.6);font-size:24px;line-height:1;color:#3a2320;flex:none}
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;padding:10px 8px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;padding:18px 12px 12px}
 .wd{font-size:13px;text-align:center;color:var(--soft);font-weight:700}
 .day{min-height:62px;border-radius:10px;background:var(--bg);padding:4px;display:flex;flex-direction:column;gap:3px;font-size:13px}
 .day.blank{background:none}
@@ -109,24 +109,24 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 .who span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .who .mini{width:6px;height:13px;margin-top:9px}
 .who .mini::before{width:6px;height:8px;top:-8px;margin-left:-3px}
-.mlist{padding:4px 16px 8px}
-.mlist .row{padding-top:12px}
-.form{padding:16px 18px;display:grid;gap:18px}
-.lb{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.mlist{padding:12px 20px 16px}
+.mlist .row{padding-top:18px}
+.form{padding:22px 22px 26px;display:grid;gap:24px}
+.lb{display:block;font-weight:700;font-size:15px;margin-bottom:10px}
 .lb small{font-weight:400;color:var(--soft)}
 .form input[type=text],.form select{width:100%;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px Nunito,sans-serif;padding:0 12px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px}
-.sw{display:flex;flex-wrap:wrap;gap:8px}
+.sw{display:flex;flex-wrap:wrap;gap:10px}
 .sw label{position:relative;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 14px 0 10px;border-radius:999px;border:1.5px solid var(--line);font-size:15px;cursor:pointer;background:var(--card)}
 .sw input{position:absolute;opacity:0;pointer-events:none}
 .sw i{width:20px;height:20px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgb(0 0 0/.1)}
 .sw label:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
 .sw label:has(input:focus-visible){outline:3px solid var(--accent)}
-.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;padding:14px}
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:16px 20px 20px}
 .th{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px solid var(--line);border-radius:18px;background:var(--bg);padding:6px 6px 10px;font-weight:700;font-size:15px;min-height:44px}
 .th.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .th canvas{display:block;width:100%;height:auto;aspect-ratio:260/190}
-.pkh{margin:14px 18px -4px;font-size:18px;font-weight:800}
+.pkh{margin:22px 22px 0;font-size:18px;font-weight:800}
 .cands{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
 .cands .th canvas{aspect-ratio:120/100;max-width:130px}
 </style>
@@ -141,32 +141,32 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 .paper.open{width:min(92vw,460px);height:min(80vh,580px);border-radius:4px;background-color:#fffdf6;box-shadow:0 18px 40px rgb(40 10 20/.35)}
 .paper.open::before{opacity:1}
 .paper.open .fl{opacity:0;transform:scale(.2);animation:none}
-.pc{position:absolute;inset:0;overflow:auto;padding:20px 20px 26px;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s;color:#33231f}
+.pc{position:absolute;inset:0;overflow:auto;padding:26px 26px 32px;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s;color:#33231f}
 .paper.open .pc{opacity:1;visibility:visible;transition:opacity .3s .42s,visibility 0s .42s}
 .pc .x{position:absolute;right:8px;top:8px;background:#f3ebe6}
 .nh{display:flex;gap:14px;align-items:flex-end;padding-right:48px}
 .nh h3{margin:0;font-size:30px;line-height:1.05;font-weight:800}
 .nh p{margin:3px 0 0;font-size:15px;color:#7b5d58}
-.pc h4{font:700 27px Caveat,cursive;margin:20px 0 2px;color:#2f4a7a}
+.pc h4{font:700 27px Caveat,cursive;margin:30px 0 6px;color:#2f4a7a}
 .gifts{list-style:none;margin:0;padding:0}
-.gifts li{display:flex;align-items:center;gap:6px;min-height:44px}
+.gifts li{display:flex;align-items:center;gap:8px;min-height:50px}
 .gifts label{display:flex;align-items:center;gap:10px;flex:1;font:500 24px/1.15 Caveat,cursive;cursor:pointer;padding:4px 0}
 .gifts input{width:22px;height:22px;accent-color:#d8344f;flex:none}
 .gifts .done span{text-decoration:line-through;opacity:.5}
 .gifts .del{width:44px;height:44px;border:0;background:none;color:#a07a75;font-size:22px;flex:none}
 .empty-g{font:500 22px Caveat,cursive;color:#8a7a75;margin:6px 0}
-.addg{display:flex;gap:8px;margin-top:8px}
+.addg{display:flex;gap:10px;margin-top:14px}
 .addg input{flex:1;min-height:46px;border:0;border-bottom:2px solid #2f4a7a;background:transparent;font:500 24px Caveat,cursive;color:#33231f;padding:0 4px;border-radius:0}
 .addg input::placeholder{color:#9aa9bf}
 .addg button{min-height:46px;border-radius:999px;border:0;background:#2f4a7a;color:#fff;padding:0 18px}
 .past{margin-top:18px;font-size:15px;color:#5d4743}
 .past summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .past p{margin:2px 0 6px;font:500 21px/1.25 Caveat,cursive}
-.ck{margin-top:22px}
+.ck{margin-top:34px}
 .ck canvas{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:300/200;margin:2px auto 4px}
 .ck textarea{width:100%;min-height:62px;border:0;border-bottom:2px solid #2f4a7a;background:transparent;font:500 23px/1.25 Caveat,cursive;color:#33231f;resize:none;padding:4px;border-radius:0}
 .ck textarea::placeholder{color:#9aa9bf}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
 .acts .btn{background:#fff;border-color:#e8d6d2;color:#33231f;font-size:15px}
 .acts .warn{color:#b3263c}
 </style>
@@ -174,11 +174,11 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 
 <style>
 #blow{align-items:center}
-.bw{width:min(92vw,400px);background:var(--card);border-radius:24px;padding:24px 22px;text-align:center;position:relative}
+.bw{width:min(92vw,400px);background:var(--card);border-radius:24px;padding:32px 26px 28px;text-align:center;position:relative}
 .bw .x{position:absolute;right:10px;top:10px;background:var(--bg);color:var(--ink)}
 .bw h3{font-size:26px;line-height:1.1;margin:8px 34px 6px;font-weight:800}
 .bw p{margin:0;color:var(--soft)}
-.bw .small{font-size:14px;margin-top:14px}
+.bw .small{font-size:14px;margin-top:20px}
 .bigc{position:relative;width:34px;height:130px;margin:66px auto 24px;border-radius:8px 8px 4px 4px;background:var(--c);box-shadow:inset -8px 0 0 rgb(0 0 0/.1);transform-origin:bottom;cursor:pointer}
 .bigc .fl{top:-34px;width:22px;height:32px;margin-left:-11px}
 .bigc.out .fl{opacity:0;transform:scale(.15) translateY(8px);animation:none}
@@ -199,7 +199,7 @@ header .add{width:54px;height:54px;border-radius:50%;border:0;background:var(--a
 const poss=n=>LANG==='tr'?gen(n):n+(/s$/i.test(n)?"'":"'s");
 function gen(n){const lo=n.toLocaleLowerCase('tr');const vs=lo.match(/[aeıioöuü]/g);const v=vs?vs[vs.length-1]:'e';const map={a:'ın',ı:'ın',e:'in',i:'in',o:'un',u:'un',ö:'ün',ü:'ün'};return n+"'"+('aeıioöuü'.includes(lo.slice(-1))?'n':'')+map[v]}
 const T={
-en:{sub:'Spin the cake with your finger and tap a slice.',subB:n=>`It's ${poss(n)} birthday today! Tap the candle on top.`,add:'Add a friend',up:'Coming up',
+en:{sub:'Spin the cake with your finger and tap a slice.',subEmpty:'Tap + to put your first friend on the cake.',subB:n=>`It's ${poss(n)} birthday today! Tap the candle on top.`,add:'Add a friend',up:'Coming up',
  sample:'These are sample friends so you can try the cake. They disappear when you add your first friend.',clear:'Clear now',empty:'Your cake is still empty.',first:'Add your first friend',
  icsAll:'Add all to calendar',backup:'Back up',restore:'Restore backup',foot:'Reminders come from your phone’s own calendar: just open the file that “Add to calendar” gives you. Each friend is reminded the chosen time ahead, and again on the morning of the birthday.',
  cd:n=>n===0?'today':n===1?'tomorrow':n+' days',ideas:n=>n+(n===1?' gift idea':' gift ideas'),noneMonth:m=>`No birthdays in ${m}.`,addIn:m=>`+ Add someone in ${m}`,
@@ -215,7 +215,7 @@ en:{sub:'Spin the cake with your finger and tap a slice.',subB:n=>`It's ${poss(n
  icsSum:n=>`${poss(n)} birthday 🎂`,icsSoon:n=>`${poss(n)} birthday is coming up. Check your gift ideas`,icsDay:n=>`It's ${poss(n)} birthday today`,icsIdeas:'Gift ideas: ',icsDef:'Birthdate Cake reminder',icsAll:'Add all to calendar',fAll:'birthdays',fOne:'birthday',fBak:'birthdate-cake-backup',
  cake:'Two-tier birthday cake: January to April on the top tier, May to December on the bottom tier',theme:'Cake & candles',themeT:'Cake & candles',pkCake:'Cake',pkCandle:'Candles',cNames:['Striped','Slim taper','Twisted','Polka dot','Silver wire'],candleSet:n=>`${n} candles lit`,themeSet:n=>`${n} is on the table`,cakeT:'Favourite cake',cakePh:'e.g. raspberry, lots of cream, white chocolate on top',
  samples:[['Emma',0,'cilek',7,[['Ceramic mug',1],['Concert tickets']]],['Leo',5,'cikolata',3,[['Coffee beans',1],['Bike bell']]],['Mia',38,'limon',7,[['A little potted plant']]],['Noah',96,'yabanmersini',14,[]],['Ava',190,'fistik',7,[['1000-piece puzzle']]]],pastSample:'Instant camera'},
-tr:{sub:'Pastayı parmağınla çevir, bir dilime dokun.',subB:n=>`Bugün ${gen(n)} doğum günü! Pastanın tepesindeki muma dokun.`,add:'Kişi ekle',up:'Yaklaşanlar',
+tr:{sub:'Pastayı parmağınla çevir, bir dilime dokun.',subEmpty:'İlk arkadaşını pastaya eklemek için + düğmesine dokun.',subB:n=>`Bugün ${gen(n)} doğum günü! Pastanın tepesindeki muma dokun.`,add:'Kişi ekle',up:'Yaklaşanlar',
  sample:'Bunlar pastayı denemen için örnek kişiler. İlk arkadaşını eklediğinde kendiliğinden kalkarlar.',clear:'Şimdi temizle',empty:'Pastan henüz boş.',first:'İlk arkadaşını ekle',
  icsAll:'Hepsini takvime ekle',backup:'Yedek al',restore:'Yedeği yükle',foot:'Hatırlatmalar telefonunun kendi takviminden gelir: “Takvime ekle” ile inen dosyayı açman yeterli. Her kişi, seçtiğin süre kadar önce ve doğum günü sabahı hatırlatılır.',
  cd:n=>n===0?'bugün':n===1?'yarın':n+' gün',ideas:n=>n+' hediye fikri',noneMonth:m=>`${m} ayında kimsenin doğum günü yok.`,addIn:m=>`+ ${m} ayına kişi ekle`,
@@ -258,13 +258,11 @@ const dname=p=>new Intl.DateTimeFormat(LANG,{day:'numeric',month:'long'}).format
 /* ---------- veri ---------- */
 const int=(v,a,b,d)=>{v=Math.round(+v);return Number.isFinite(v)?Math.min(b,Math.max(a,v)):d};
 function clean(o){if(!o||!Array.isArray(o.people))return null;return{updated:+o.updated||0,style:int(o.style,0,4,0),candle:int(o.candle,0,4,0),people:o.people.slice(0,500).map(p=>({id:String(p.id||uid()).slice(0,20),name:String(p.name||'?').slice(0,30),m:int(p.m,0,11,0),d:int(p.d,1,31,1),flavor:fl(p.flavor)[0],remind:[1,3,7,14].includes(+p.remind)?+p.remind:7,sample:!!p.sample,cake:String(p.cake||'').slice(0,160),gifts:(Array.isArray(p.gifts)?p.gifts:[]).slice(0,100).map(g=>({id:String(g.id||uid()).slice(0,20),t:String(g.t||'').slice(0,80),bought:!!g.bought})),past:(Array.isArray(p.past)?p.past:[]).slice(0,60).map(y=>({year:int(y.year,1900,3000,2000),items:(Array.isArray(y.items)?y.items:[]).slice(0,100).map(x=>String(x).slice(0,80))})),blown:p.blown==null?null:int(p.blown,1900,3000,null),cycle:int(p.cycle,0,3000,0)}))}}
-function sampleData(){const n=today();const ps=t('samples').map(([name,off,flavor,remind,gifts])=>{const d=new Date(n);d.setDate(d.getDate()+off);return{id:uid(),name,m:d.getMonth(),d:d.getDate(),flavor,remind,sample:true,gifts:gifts.map(x=>({id:uid(),t:x[0],bought:!!x[1]})),past:[],blown:null,cycle:0}});
- ps[0].past=[{year:n.getFullYear()-1,items:[t('pastSample')]}];return{people:ps,updated:0,style:0,candle:0}}
 function rollOver(p,c){if(p.cycle>=c)return;const b=p.gifts.filter(g=>g.bought).map(g=>g.t);if(b.length)p.past.unshift({year:p.cycle,items:b});p.gifts=p.gifts.filter(g=>!g.bought);p.cycle=c}
 function normalize(){for(const p of S.people){if(!p.cycle)p.cycle=nextYear(p);rollOver(p,daysTo(p)===0&&p.blown===thisY()?thisY()+1:nextYear(p))}}
 function loadLocal(){try{const j=localStorage.getItem(LK);return j?clean(JSON.parse(j)):null}catch(e){return null}}
 setNames();
-let S=loadLocal()||sampleData();normalize();
+let S=loadLocal()||{people:[],updated:0,style:0,candle:0};normalize();
 let dbRef=null,DL=null,saveT=null,writing=false,again=false;
 function save(){S.updated=Date.now();try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}clearTimeout(saveT);saveT=setTimeout(flush,700)}
 async function flush(){if(!dbRef)return;if(writing){again=true;return}writing=true;try{await dbRef.set(JSON.parse(JSON.stringify(S)))}catch(e){}writing=false;if(again){again=false;flush()}}
@@ -381,7 +379,7 @@ function row(p){const n=daysTo(p);return`<li><button data-id="${esc(p.id)}"><i c
 function applyStatic(){document.documentElement.lang=LANG;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));$('#addBtn').setAttribute('aria-label',t('add'));cv.setAttribute('aria-label',t('cake'));
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===LANG)))}
 function renderAll(){
- const bp=S.people.find(pending);$('#sub').textContent=bp?t('subB',bp.name):t('sub');
+ const bp=S.people.find(pending);$('#sub').textContent=bp?t('subB',bp.name):S.people.length?t('sub'):t('subEmpty');
  if(!$('#sheet').hidden&&$('#sheetIn').dataset.view==='cal')renderCal()}
 
 /* ---------- takvim ---------- */
